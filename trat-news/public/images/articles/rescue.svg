@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+<defs><radialGradient id="b"><stop offset="0" stop-color="#FF6A13" stop-opacity=".9"></stop><stop offset="1" stop-color="#FF6A13" stop-opacity="0"></stop></radialGradient></defs>
+<rect width="800" height="500" fill="#161616"></rect>
+<circle cx="400" cy="150" r="260" fill="url(#b)" opacity=".5"></circle>
+<rect y="400" width="800" height="100" fill="#0A0A0A"></rect>
+<g fill="#F3F2F0" opacity=".7"><rect x="60" y="446" width="90" height="6"></rect><rect x="260" y="446" width="90" height="6"></rect><rect x="460" y="446" width="90" height="6"></rect><rect x="660" y="446" width="90" height="6"></rect></g>
+<rect x="150" y="230" width="360" height="160" fill="#F3F2F0"></rect>
+<path d="M510 270 H580 L640 330 V390 H510Z" fill="#F3F2F0"></path>
+<path d="M530 280 H572 L612 326 H530Z" fill="#0E0E0E"></path>
+<rect x="150" y="320" width="490" height="22" fill="#FF6A13"></rect>
+<rect x="300" y="196" width="80" height="34" fill="#FF6A13"></rect><circle cx="340" cy="190" r="34" fill="#FF6A13" opacity=".4"></circle>
+<g fill="#FF6A13"><rect x="296" y="254" width="26" height="62"></rect><rect x="278" y="272" width="62" height="26"></rect></g>
+<rect x="170" y="252" width="90" height="46" fill="#0E0E0E"></rect>
+<g fill="#0E0E0E"><circle cx="240" cy="394" r="38"></circle><circle cx="560" cy="394" r="38"></circle></g>
+<g fill="#5B5752"><circle cx="240" cy="394" r="18"></circle><circle cx="560" cy="394" r="18"></circle></g>
+</svg>
