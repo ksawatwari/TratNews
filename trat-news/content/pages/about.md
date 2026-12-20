@@ -1,4 +1,3 @@
-[about.md](https://github.com/user-attachments/files/36605794/about.md)
 ---
 slug: about
 title: เกี่ยวกับตราด NEWS
