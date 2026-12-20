@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/* ───── Design tokens (ดึงมาจากดีไซน์เดิม: ส้ม #FF6A13 + ดำ) ───── */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --fg: #0e0e0e;
+  --mut: #5b5752;
+  --line: #e5e5e5;
+  --soft: #f7f7f7;
+  --ac: #ff6a13;
+  --br: #b83a00;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #141414;
+    --fg: #f2f0ed;
+    --mut: #a8a29a;
+    --line: #2e2e2e;
+    --soft: #1b1b1b;
+    --br: #ff8a4d;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--bg);
+  --color-fg: var(--fg);
+  --color-mute: var(--mut);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --color-accent: var(--ac);
+  --color-brand: var(--br);
+  --color-night: #0e0e0e;
+  --color-night-mute: #d9d5ce;
+  --font-sans: "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anuphan", "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --breakpoint-xs: 30rem;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+}
+h1, h2, h3, h4 { font-family: var(--font-display); }
+:focus-visible { outline: 3px solid var(--ac); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* ───── ส่วนประกอบที่ใช้ซ้ำทั่วเว็บ ───── */
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1240px] px-4 sm:px-6; }
+  .field {
+    @apply h-11 w-full rounded-sm border border-line bg-paper px-3.5 text-[15px] text-fg transition-colors placeholder:text-mute hover:border-mute focus:border-accent;
+  }
+  textarea.field { @apply h-auto py-2.5; }
+  .btn {
+    @apply inline-flex h-11 cursor-pointer items-center justify-center whitespace-nowrap rounded-sm bg-night px-5 font-display text-[15px] font-semibold text-white transition hover:-translate-y-px hover:brightness-125 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-accent { @apply bg-accent text-night hover:brightness-110; }
+  .btn-ghost { @apply border border-[#5a5651] bg-transparent text-white; }
+  .chip {
+    @apply inline-block bg-accent px-2.5 font-display text-[13px] leading-[1.7] font-semibold text-night;
+  }
+  .title-link { @apply decoration-accent decoration-[3px] underline-offset-[5px] group-hover:underline; }
+}
+
+/* ───── เนื้อหาข่าว (markdown → HTML) ───── */
+.article-body { --body-size: 19px; }
+.article-body > * { max-width: 720px; }
+.article-body p { font-size: var(--body-size); line-height: 1.9; margin: 0 0 1.35em; }
+.article-body h2 { font-size: 1.6rem; line-height: 1.5; font-weight: 700; margin: 1.6em 0 .5em; }
+.article-body h3 { font-size: 1.3rem; line-height: 1.5; font-weight: 700; margin: 1.4em 0 .4em; }
+.article-body ul, .article-body ol { font-size: var(--body-size); line-height: 1.9; padding-left: 1.4em; margin: 0 0 1.35em; }
+.article-body ul { list-style: disc; } .article-body ol { list-style: decimal; }
+.article-body a { color: var(--br); text-decoration: underline; text-underline-offset: 3px; }
+.article-body blockquote { margin: 1.6em 0; padding-left: 20px; border-left: 5px solid var(--ac); }
+.article-body blockquote p { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.6; margin: 0; }
+.article-body blockquote p + p { font-family: var(--font-sans); font-weight: 400; font-size: .9rem; color: var(--mut); padding-top: 6px; }
+.article-body img { max-width: 100%; height: auto; }
+.article-body hr { border-color: var(--line); margin: 2em 0; }
+
+.static-page h2 { font-size: 1.5rem; font-weight: 700; margin: 1.8em 0 .5em; }
+.static-page p, .static-page li { max-width: 680px; line-height: 1.9; font-size: 1.05rem; }
+.static-page p { margin: 0 0 1em; }
+.static-page ul { list-style: disc; padding-left: 1.4em; margin: 0 0 1em; }
+.static-page blockquote { border-left: 4px solid var(--ac); padding-left: 14px; color: var(--mut); margin: 0 0 1.2em; max-width: 680px; }
+.static-page a { color: var(--br); text-decoration: underline; }
