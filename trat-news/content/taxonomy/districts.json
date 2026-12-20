@@ -1,0 +1,9 @@
+[
+  { "slug": "mueang-trat", "name": "เมืองตราด", "nameEn": "Mueang Trat", "province": "ตราด" },
+  { "slug": "khlong-yai",  "name": "คลองใหญ่",  "nameEn": "Khlong Yai",  "province": "ตราด" },
+  { "slug": "khao-saming", "name": "เขาสมิง",   "nameEn": "Khao Saming", "province": "ตราด" },
+  { "slug": "bo-rai",      "name": "บ่อไร่",     "nameEn": "Bo Rai",      "province": "ตราด" },
+  { "slug": "laem-ngop",   "name": "แหลมงอบ",   "nameEn": "Laem Ngop",   "province": "ตราด" },
+  { "slug": "koh-kood",    "name": "เกาะกูด",    "nameEn": "Ko Kut",      "province": "ตราด" },
+  { "slug": "koh-chang",   "name": "เกาะช้าง",   "nameEn": "Ko Chang",    "province": "ตราด" }
+]

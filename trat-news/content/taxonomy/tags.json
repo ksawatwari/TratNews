@@ -1,0 +1,14 @@
+[
+  { "slug": "durian",       "name": "ทุเรียน" },
+  { "slug": "rain",         "name": "ฝนตกหนัก" },
+  { "slug": "new-year",     "name": "ปีใหม่" },
+  { "slug": "long-holiday", "name": "วันหยุดยาว" },
+  { "slug": "ferry",        "name": "เรือโดยสาร" },
+  { "slug": "road-safety",  "name": "ความปลอดภัยบนถนน" },
+  { "slug": "volunteer",    "name": "จิตอาสา" },
+  { "slug": "coral",        "name": "ปะการัง" },
+  { "slug": "fishery",      "name": "ประมง" },
+  { "slug": "community",    "name": "ชุมชน" },
+  { "slug": "border-pass",  "name": "ด่านชายแดน" },
+  { "slug": "beach",        "name": "ชายหาด" }
+]

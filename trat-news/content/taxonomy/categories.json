@@ -1,0 +1,9 @@
+[
+  { "slug": "local",       "name": "ท้องถิ่น",     "nameEn": "Local",       "description": "ข่าวชุมชน หน่วยงานรัฐ และความเคลื่อนไหวในพื้นที่ตราด", "order": 1, "showInNav": true },
+  { "slug": "travel",      "name": "ท่องเที่ยว",   "nameEn": "Travel",      "description": "ข่าวท่องเที่ยว เกาะ ทะเล และการเดินทางในตราด",          "order": 2, "showInNav": true },
+  { "slug": "economy",     "name": "เศรษฐกิจ",     "nameEn": "Economy",     "description": "เกษตร ประมง การค้า และเศรษฐกิจท้องถิ่น",                "order": 3, "showInNav": true },
+  { "slug": "border",      "name": "ชายแดน",       "nameEn": "Border",      "description": "ข่าวด่านชายแดน การค้าชายแดน และความมั่นคง",              "order": 4, "showInNav": true },
+  { "slug": "society",     "name": "สังคม",        "nameEn": "Society",     "description": "ข่าวสังคม คุณภาพชีวิต และกิจกรรมจิตอาสา",               "order": 5, "showInNav": true },
+  { "slug": "environment", "name": "สิ่งแวดล้อม",  "nameEn": "Environment", "description": "ทะเล ป่า ปะการัง และการอนุรักษ์",                       "order": 6, "showInNav": true },
+  { "slug": "accident",    "name": "อุบัติเหตุ",    "nameEn": "Accident",    "description": "อุบัติเหตุ ภัยพิบัติ และการแจ้งเตือนความปลอดภัย",         "order": 7, "showInNav": true }
+]
